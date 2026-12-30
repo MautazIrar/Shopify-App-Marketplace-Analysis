@@ -1,5 +1,8 @@
 # Shopify App Marketplace Analysis | Power BI
 
+**Primary analytics tool:** Power BI Desktop (DAX, dashboard analysis)  
+**Data source:** Excel
+
 **Mautaz Irar · TripleTen Business Intelligence Analytics academic project**
 
 A three-page Power BI analysis of Shopify app listings, review volume, user ratings, review helpfulness, and developer engagement. The objective is to identify practical marketplace performance indicators for app developers and product teams.
