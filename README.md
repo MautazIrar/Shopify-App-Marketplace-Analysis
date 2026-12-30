@@ -1,5 +1,7 @@
 # Shopify App Marketplace Analysis | Power BI
 
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-E5B600?style=flat-square)
+
 **Primary analytics tool:** Power BI Desktop (DAX, dashboard analysis)  
 **Data source:** Excel
 
