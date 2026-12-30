@@ -1,0 +1,12 @@
+metric,value
+app_rows,7341
+unique_nonblank_app_ids,7341
+duplicate_app_id_rows,0
+review_rows,640633
+review_rows_without_app_match,0
+review_rows_with_nonempty_developer_reply,131483
+review_rows_with_no_reply,509150
+reply_rate_percent,20.5239
+candidate_average_helpful_score,5.478314
+apps_categories_rows,10164
+categories_rows,9
